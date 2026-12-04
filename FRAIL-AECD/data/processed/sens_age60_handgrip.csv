@@ -1,0 +1,7 @@
+Model,MAE,RMSE,R2,CV10 MAE mean,CV10 MAE std
+Linear Regression,3.786,5.204,0.608,4.045,0.277
+XGBoost Regressor,3.755,5.18,0.611,3.953,0.246
+CatBoost Regressor,3.675,5.005,0.637,3.88,0.241
+EBM Regressor,3.674,5.106,0.622,3.933,0.267
+SVR (RBF),3.92,5.261,0.599,4.124,0.241
+MLP Regressor,4.091,5.478,0.565,4.379,0.329

@@ -12,6 +12,10 @@ Once downloaded/opened, the platform allows users to perform outcome predictions
 
 
 
+## Reproducing the analyses
+
+The analysis code is in [FRAIL-AECD](FRAIL-AECD). See [FRAIL-AECD/README.md](FRAIL-AECD/README.md) for the execution order (notebooks 02-07, 08/09, `scripts/rebuild_text_features.py`, then 11a-11d) and for how preprocessing and evaluation avoid data leakage.
+
 ## Developed at
 
 -   FR(AI)L is developed and maintaned at NOVA School of Science and Technology, Universidade NOVA de Lisboa.
