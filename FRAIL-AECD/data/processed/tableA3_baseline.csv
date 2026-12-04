@@ -1,0 +1,36 @@
+Variable,Category,n,Statistic
+\textit{Demographic and programme},,,
+Age (years),,2853.0,70.0 [66.0--74.0]
+Age group,$<$60,115.0,4.0\%
+,60--69,1265.0,44.3\%
+,70--79,1288.0,45.1\%
+,$\geq$80,185.0,6.5\%
+Sex,Female,1940.0,68.0\%
+,Male,913.0,32.0\%
+Education (years),,1870.0,4 [4--6]
+Programme modality,Aquatic,2642.0,92.6\%
+,Aquatic + land,134.0,4.7\%
+,Land,76.0,2.7\%
+Weekly sessions,$\leq$2,2698.0,94.6\%
+,$>$2,154.0,5.4\%
+\textit{Anthropometry},,,
+Height (cm),,2836.0,155.5 [151.0--162.0]
+Weight (kg),,2843.0,72.1 [63.9--79.9]
+BMI (kg/m$^2$),,2829.0,29.2 [26.6--32.2]
+Fat mass (\%),,2819.0,36.7 [30.6--42.6]
+Lean mass (kg),,2818.0,30.7 [25.0--40.8]
+Visceral fat (level),,2642.0,14.0 [10.0--21.0]
+\textit{Physical performance},,,
+"Handgrip strength, best (kg)",,2843.0,24.7 [20.0--30.9]
+Probable sarcopenia$^{a}$,Yes,385.0,13.5\%
+"TUG, simple (s)",,2845.0,6.7 [5.9--7.8]
+"TUG, dual task (s)",,2843.0,7.3 [6.3--8.7]
+Sit-to-stand (repetitions),,2845.0,15 [12--17]
+6-minute walk distance (m),,2831.0,507 [450--560]
+\textit{Cognition and self-reported health},,,
+MMSE total (0--30),,2745.0,27 [25--29]
+EQ-5D VAS (0--100),,2835.0,80 [60--90]
+EQ-5D mobility problems$^{b}$,Yes,980.0,35.4\%
+\textit{Falls (previous 12 months)},,,
+At least one fall,Yes,658.0,23.2\%
+Fear of falling,Yes,1219.0,43.7\%
